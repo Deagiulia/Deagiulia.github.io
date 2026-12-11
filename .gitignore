@@ -1,0 +1,10 @@
+cloudflared
+gh
+gh.tgz
+server.log
+server.pid
+tunnel.log
+tunnel.pid
+*.session
+.env
+__pycache__/
